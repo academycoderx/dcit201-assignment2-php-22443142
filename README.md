@@ -1,4 +1,3 @@
-# https-github.com-academycoderx-dcit201-assignment2-php--22443142
 # DCIT 201 Assignment 2: Object-Oriented Programming in PHP
 
 **Name:** David Appiagyei  
@@ -89,7 +88,7 @@ Parent of ElectronicItem: Product
 ### Overriding getSku() in FoodItem
 
 ```
-[paste the real error here]
+Fatal error: Cannot override final method Product::getSku() in .../q2-inheritance/FoodItem.php
 ```
 
 This happens because `getSku()` is declared `final` in `Product`, so no subclass may override it.
