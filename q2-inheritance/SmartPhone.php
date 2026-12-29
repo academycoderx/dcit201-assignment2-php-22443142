@@ -2,7 +2,7 @@
 //NAME : DAVID APPIAGYEI
 // ID : 22443142
 // QUESTION :2
-
+declare(strict_types=1); 
 class SmartPhone extends ElectronicItem {
 
     public function __construct(string $name, float $price, string $sku, int $warrantyMonths, private int $storageGb) {
