@@ -1,9 +1,10 @@
+
+
+<?php 
 // NAME: DAVID APPIAGYEI 
 // ID: 22443142
 // QUESTION:1 
 
-
-<?php 
 
 declare(strict_types = 1);
 
